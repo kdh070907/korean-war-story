@@ -1,4 +1,4 @@
-# 전쟁 시뮬레이션(태린의 휴대폰)
+# 태린이 휴대폰(전쟁 시뮬레이션)
 
 사이트: https://kdh070907.github.io/korean-war-story/
 
